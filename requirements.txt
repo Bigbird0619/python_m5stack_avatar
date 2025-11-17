@@ -1,0 +1,7 @@
+Pillow
+PySide6
+numpy
+pyaudio  # optional, for microphone input
+# On Windows, for system audio capture you may want:
+# pycaw
+# comtypes
